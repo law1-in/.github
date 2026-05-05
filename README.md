@@ -2,10 +2,8 @@
 
 <p align="center">
   <samp>
-    <a href="https://adarsh.madrecha.com">blog</a> .
-    <a href="https://twitter.com/adarshmadrecha">twitter</a> .
-    <a href="https://www.linkedin.com/in/adarshmadrecha/">linkedin</a> .
-    <a href="https://unsplash.com/@adarshmadrecha">unsplash</a> .
-    <a href="https://github.com/sponsors/adarshmadrecha">sponsor</a>
+    <a href="https://law1.in">website</a> .
+    <a href="https://x.com/law1_in">X</a> .
+    <a href="https://www.instagram.com/law1_in/">instagram</a> 
   </samp>
 </p>
