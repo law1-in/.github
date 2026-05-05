@@ -11,3 +11,12 @@
 🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 -->
 
+--- 
+
+<p align="center">
+  <samp>
+    <a href="https://law1.in">website</a> .
+    <a href="https://x.com/law1_in">X</a> .
+    <a href="https://www.instagram.com/law1_in/">instagram</a> 
+  </samp>
+</p>
